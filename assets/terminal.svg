@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="380" viewBox="0 0 420 380">
+  <defs>
+    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2F6BFF" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#0A0E1A" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="l1"><rect x="20" y="62" height="22" width="0"><animate attributeName="width" values="0;0;380;380;0" keyTimes="0;0.02;0.08;0.95;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="l2"><rect x="20" y="92" height="22" width="0"><animate attributeName="width" values="0;0;380;380;0" keyTimes="0;0.1;0.18;0.95;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="l3"><rect x="20" y="138" height="22" width="0"><animate attributeName="width" values="0;0;380;380;0" keyTimes="0;0.22;0.28;0.95;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="l4"><rect x="20" y="168" height="22" width="0"><animate attributeName="width" values="0;0;380;380;0" keyTimes="0;0.3;0.4;0.95;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="l5"><rect x="20" y="214" height="22" width="0"><animate attributeName="width" values="0;0;380;380;0" keyTimes="0;0.44;0.5;0.95;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="l6"><rect x="20" y="244" height="22" width="0"><animate attributeName="width" values="0;0;380;380;0" keyTimes="0;0.52;0.6;0.95;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="l7"><rect x="20" y="290" height="22" width="0"><animate attributeName="width" values="0;0;380;380;0" keyTimes="0;0.64;0.7;0.95;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="l8"><rect x="20" y="320" height="22" width="0"><animate attributeName="width" values="0;0;380;380;0" keyTimes="0;0.72;0.8;0.95;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+  </defs>
+  <rect width="420" height="380" rx="12" fill="#0A0E1A" stroke="#1F2740"/>
+  <rect width="420" height="380" rx="12" fill="url(#glow)"/>
+  <rect width="420" height="36" rx="12" fill="#121829"/>
+  <rect y="24" width="420" height="12" fill="#121829"/>
+  <circle cx="20" cy="18" r="5" fill="#E5383B"/>
+  <circle cx="38" cy="18" r="5" fill="#8A93A6"/>
+  <circle cx="56" cy="18" r="5" fill="#2F6BFF"/>
+  <text x="210" y="22" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" fill="#8A93A6">anhaf@dev: ~</text>
+  <g font-family="'JetBrains Mono',Consolas,monospace" font-size="14">
+    <text x="20" y="78" fill="#5B8CFF" clip-path="url(#l1)">$ <tspan fill="#E8ECF4">whoami</tspan></text>
+    <text x="20" y="108" fill="#8A93A6" clip-path="url(#l2)">python automation · full-stack</text>
+    <text x="20" y="154" fill="#5B8CFF" clip-path="url(#l3)">$ <tspan fill="#E8ECF4">cat focus.txt</tspan></text>
+    <text x="20" y="184" fill="#8A93A6" clip-path="url(#l4)">bots · scraping · apis · security</text>
+    <text x="20" y="230" fill="#5B8CFF" clip-path="url(#l5)">$ <tspan fill="#E8ECF4">python deploy.py --prod</tspan></text>
+    <text x="20" y="260" fill="#2F6BFF" clip-path="url(#l6)">✔ <tspan fill="#8A93A6">tests passed · secured · live</tspan></text>
+    <text x="20" y="306" fill="#5B8CFF" clip-path="url(#l7)">$ <tspan fill="#E8ECF4">echo $MOTTO</tspan></text>
+    <text x="20" y="336" fill="#E5383B" clip-path="url(#l8)">Software you can rely on.</text>
+  </g>
+  <rect x="20" y="350" width="9" height="16" fill="#E5383B">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+</svg>
