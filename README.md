@@ -10,10 +10,6 @@
 
 ## 🐺 About Me
 
-<table>
-<tr>
-<td width="55%" valign="top">
-
 ```javascript
 const anhaf = {
   role: "Python Automation Engineer & Full-Stack Developer",
@@ -44,13 +40,6 @@ const anhaf = {
 };
 ```
 
-</td>
-<td width="45%" valign="top">
-  <img src="./assets/terminal.svg" width="100%" alt="Animated terminal intro"/>
-</td>
-</tr>
-</table>
-
 > *"Every repetitive task is a small theft of human potential. I write code that steals it back."*
 > <br/>— **F. ANHAF DEV**
 
@@ -61,8 +50,6 @@ const anhaf = {
   <a href="https://t.me/anhafxd"><img src="https://img.shields.io/badge/Telegram-@anhafxd-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0A0E1A" alt="Telegram"/></a>
   <a href="https://t.me/anhafdev"><img src="https://img.shields.io/badge/Channel-@anhafdev-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0A0E1A" alt="Telegram channel"/></a>
   <a href="mailto:contact@anhaf.dev"><img src="https://img.shields.io/badge/Email-contact@anhaf.dev-E5383B?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0A0E1A" alt="Email"/></a>
-  <a href="https://www.fiverr.com/tonmoy_anhaf"><img src="https://img.shields.io/badge/Fiverr-Hire%20Me-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white&labelColor=0A0E1A" alt="Fiverr"/></a>
-  <a href="https://www.upwork.com/freelancers/anhaf"><img src="https://img.shields.io/badge/Upwork-Hire%20Me-6FDA44?style=for-the-badge&logo=upwork&logoColor=white&labelColor=0A0E1A" alt="Upwork"/></a>
 </p>
 
 ## 🛠️ Tech Stack
@@ -114,8 +101,6 @@ const anhaf = {
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=anhafdev&theme=tokyonight" width="49%" alt="GitHub stats"/>
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=anhafdev&theme=tokyonight" width="49%" alt="Top languages by commit"/>
 </p>
-
-
 
 
 <p align="center">
