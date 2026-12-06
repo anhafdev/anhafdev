@@ -1,157 +1,123 @@
-<div align="center">
+<p align="center">
+  <img src="./assets/banner.svg" width="100%" alt="F. ANHAF DEV — Python Automation Engineer and Full-Stack Developer"/>
+</p>
 
-<img src="assets/hero.gif" width="820" alt="ANHAFDEV - Python Automation Engineer, Backend and Full-Stack Developer" />
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=anhafdev&label=Profile%20Views&color=2F6BFF&style=for-the-badge" alt="Profile views"/>
+  <a href="https://github.com/anhafdev?tab=followers"><img src="https://img.shields.io/github/followers/anhafdev?label=Followers&style=for-the-badge&color=2F6BFF&labelColor=0A0E1A" alt="Followers"/></a>
+  <img src="https://img.shields.io/github/stars/anhafdev?affiliations=OWNER&label=Stars&style=for-the-badge&color=E5383B&labelColor=0A0E1A" alt="Stars"/>
+</p>
 
-<br />
-
-<img src="https://komarev.com/ghpvc/?username=anhafdev&label=TOTAL%20VIEWS&color=1f6feb&style=for-the-badge" alt="Total views" />
-<a href="https://github.com/anhafdev?tab=followers"><img src="https://img.shields.io/github/followers/anhafdev?label=TOTAL%20FOLLOWERS&logo=github&color=2ea043&style=for-the-badge" alt="Total followers" /></a>
-<img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fanhafdev%2Fanhafdev%2Fmain%2Fassets%2Fstars.json&style=for-the-badge" alt="Total stars" />
-
-</div>
-
-<br />
-
-## 👋 About Me
-
-> Every repetitive task is a small theft of human potential. I write code that steals it back.
-
-I'm a **Python Automation Engineer and Full-Stack Developer** who builds software to solve practical problems. I take an idea from requirements to a working, secure solution: designing the logic, connecting APIs and services, and shipping an interface people actually use.
-
-I value clear communication, dependable delivery, and code that stays maintainable after I hand it over.
-
-<div align="center">
-
-| 🧠 Experience | 🌍 Timezone | 🗣️ Languages | ⚡ Response | 🛡️ Security |
-| :---: | :---: | :---: | :---: | :---: |
-| **3+ years** in production | **UTC+6** (Bangladesh) | **Bangla · English** | Same-day replies | Built in, then tested |
-
-</div>
-
-## 📬 Contact
-
-<div align="center">
-
-<a href="https://t.me/anhafdev"><img src="https://img.shields.io/badge/Telegram-@anhafdev-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-<a href="mailto:contact@anhaf.dev"><img src="https://img.shields.io/badge/Email-CONTACT@ANHAF.DEV-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://anhaf.dev"><img src="https://img.shields.io/badge/Portfolio-anhaf.dev-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-
-<a href="https://www.fiverr.com/tonmoy_anhaf"><img src="https://img.shields.io/badge/Fiverr-@tonmoy_anhaf-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr" /></a>
-<a href="https://www.upwork.com/freelancers/anhaf?mp_source=share"><img src="https://img.shields.io/badge/Upwork-Hire%20me-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" /></a>
-
-</div>
-
-## ⚙️ What I Can Build
+## 🐺 About Me
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🤖 Python Automation</h3>
-      Custom scripts, browser automation, web scraping, data processing, and workflow automation that removes manual work for good.
-    </td>
-    <td width="50%" valign="top">
-      <h3>🚀 Backend &amp; APIs</h3>
-      FastAPI and Flask services, REST APIs, authentication flows, payment logic, and clean integrations between systems.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌐 Full-Stack Web Apps</h3>
-      Responsive frontends in React and Next.js, wired to secure backends, from landing pages to full products.
-    </td>
-    <td width="50%" valign="top">
-      <h3>📨 Bots &amp; Integrations</h3>
-      Telegram bots with aiogram, crypto payment and deposit verification, and API-connected tools tailored to your business.
-    </td>
-  </tr>
+<tr>
+<td width="55%" valign="top">
+
+```javascript
+const anhaf = {
+  role: "Python Automation Engineer & Full-Stack Developer",
+  experience: "3+ years in production",
+  location: "Bangladesh 🇧🇩 (UTC+6)",
+
+  building: [
+    "Telegram Bots & Automation Systems",
+    "Full-Stack Web Platforms",
+    "Secure APIs & Payment Flows",
+  ],
+
+  learning: [
+    "AI Agents & MCP Servers",
+    "Advanced Reverse Engineering",
+    "System Design",
+  ],
+
+  tech: {
+    frontend: ["HTML", "CSS", "JavaScript", "TypeScript", "React"],
+    backend: ["Python", "FastAPI", "Flask", "Node.js"],
+    automation: ["aiogram", "Playwright", "Camoufox", "httpx"],
+    database: ["PostgreSQL", "Supabase"],
+    security: ["Reverse Engineering", "Pentesting", "OWASP Top 10"],
+  },
+
+  hobbies: ["Gaming", "Coding", "Building new things"],
+};
+```
+
+</td>
+<td width="45%" valign="top">
+  <img src="./assets/terminal.svg" width="100%" alt="Animated terminal intro"/>
+</td>
+</tr>
 </table>
 
-<div align="center">
-  <br />
-  <img src="assets/terminal.gif" width="760" alt="Terminal animation: 6 hours of manual work become 0 seconds" />
-</div>
+> *"Every repetitive task is a small theft of human potential. I write code that steals it back."*
+> <br/>— **F. ANHAF DEV**
 
-## 📦 Shipped Work
+## 📫 Connect With Me
 
-Client details stay private. Here is the kind of work I deliver.
+<p align="center">
+  <a href="https://anhaf.dev"><img src="https://img.shields.io/badge/Website-anhaf.dev-2F6BFF?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0A0E1A" alt="Website"/></a>
+  <a href="https://t.me/anhafxd"><img src="https://img.shields.io/badge/Telegram-@anhafxd-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0A0E1A" alt="Telegram"/></a>
+  <a href="https://t.me/anhafdev"><img src="https://img.shields.io/badge/Channel-@anhafdev-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0A0E1A" alt="Telegram channel"/></a>
+  <a href="mailto:contact@anhaf.dev"><img src="https://img.shields.io/badge/Email-contact@anhaf.dev-E5383B?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0A0E1A" alt="Email"/></a>
+  <a href="https://www.fiverr.com/tonmoy_anhaf"><img src="https://img.shields.io/badge/Fiverr-Hire%20Me-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white&labelColor=0A0E1A" alt="Fiverr"/></a>
+  <a href="https://www.upwork.com/freelancers/anhaf"><img src="https://img.shields.io/badge/Upwork-Hire%20Me-6FDA44?style=for-the-badge&logo=upwork&logoColor=white&labelColor=0A0E1A" alt="Upwork"/></a>
+</p>
 
-| Project type | What it does | Stack |
-| :--- | :--- | :--- |
-| ⛴️ **Availability monitor bot** | Watches a booking source around the clock and alerts the client on Telegram the moment a spot opens | `Python` `Playwright` `aiogram` |
-| 💰 **Crypto deposit verification** | Self-hosted TXID-based payment checking for BTC and USDT, with no paid third-party services | `FastAPI` `Python` |
-| 💬 **AI business assistant bot** | Telegram Business bot that answers customers automatically with an AI backend | `aiogram` `FastAPI` |
-| 🔐 **Join-request approver** | Instantly approves channel and group join requests with inline onboarding | `aiogram` |
-| 🌾 **Krishok Bondhu** | AI crop-disease assistant for Bangladeshi farmers, built for the Meta AI hackathon | [`Python`](https://github.com/anhafdev/Krishok-Bondhu) |
-| 📚 **Git Visual Book** | Animated interactive book teaching Git and GitHub in 28 lessons | [`HTML`](https://github.com/anhafdev/git-visual-book) |
+## 🛠️ Tech Stack
 
-> More details and case studies on **[anhaf.dev](https://anhaf.dev)**
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,flask,js,ts,html,css,react,nodejs,postgres,supabase,redis,docker,linux,bash,git,github,githubactions,vscode,cloudflare,vercel,figma,postman,nginx&perline=12&theme=dark" alt="Tech stack icons"/>
+</p>
 
-## 🛡️ Security First
+<p align="center">
+  <img src="https://img.shields.io/badge/aiogram-2F6BFF?style=for-the-badge&logo=telegram&logoColor=white" alt="aiogram"/>
+  <img src="https://img.shields.io/badge/Telegram%20Bot%20API-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Bot API"/>
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright"/>
+  <img src="https://img.shields.io/badge/Camoufox-E5383B?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Camoufox"/>
+  <img src="https://img.shields.io/badge/httpx-121829?style=for-the-badge&logo=python&logoColor=white" alt="httpx"/>
+  <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic"/>
+  <img src="https://img.shields.io/badge/BeautifulSoup-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="BeautifulSoup"/>
+  <img src="https://img.shields.io/badge/Crypto%20Payments-F7931A?style=for-the-badge&logo=bitcoin&logoColor=white" alt="Crypto payments"/>
+  <img src="https://img.shields.io/badge/Reverse%20Engineering-E5383B?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Reverse engineering"/>
+  <img src="https://img.shields.io/badge/Cyber%20Security-0A0E1A?style=for-the-badge&logo=owasp&logoColor=white" alt="Cyber security"/>
+  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite"/>
+  <img src="https://img.shields.io/badge/mitmproxy-121829?style=for-the-badge&logo=python&logoColor=white" alt="mitmproxy"/>
+</p>
 
-Most freelancers build features. I also break them before anyone else can.
+## 💼 What I Build
 
-- **Implementation:** input validation, authentication, rate limiting, secrets handling, safe payment flows
-- **Testing:** manual and tool-assisted checks against common web vulnerabilities before delivery
-- **Audits:** review and fixing of AI-generated ("vibe-coded") web apps that ship with hidden security holes
+| Service | What you get |
+| :-- | :-- |
+| 🤖 **Telegram Bots** | aiogram bots, payments, admin panels, Mini Apps |
+| 🕷️ **Web Scraping** | Playwright / Camoufox scrapers, clean data exports |
+| 🌐 **Website Development** | Full-stack sites with React frontends and FastAPI backends |
+| 🎨 **UI Design** | Clean, responsive interfaces |
+| 🔌 **API Integration** | REST APIs, webhooks, third-party services |
+| 💳 **Crypto Payment Systems** | BTC / USDT deposit flows and verification |
+| 🔍 **Reverse Engineering** | API & traffic analysis, private endpoint mapping, protocol docs (authorized work only) |
+| 🛡️ **Cyber Security** | Security audits, penetration testing, vulnerability fixes, app hardening |
 
-## 🧰 Tech Stack
+## 📊 GitHub Analytics
 
-<div align="center">
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anhafdev&theme=tokyonight" width="100%" alt="Profile details"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=py,fastapi,flask,nextjs,react,ts,js,html,css,supabase,vercel,git,github&perline=13" alt="Core stack" />
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=anhafdev&theme=tokyonight" width="49%" alt="Top languages by repo"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=anhafdev&theme=tokyonight&utcOffset=6" width="49%" alt="Commits by time of day"/>
+</p>
 
-<br /><br />
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=anhafdev&theme=tokyonight" width="49%" alt="GitHub stats"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=anhafdev&theme=tokyonight" width="49%" alt="Top languages by commit"/>
+</p>
 
-<img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" />
-<img src="https://img.shields.io/badge/aiogram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="aiogram" />
-<img src="https://img.shields.io/badge/Telegram%20Bot%20API-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Bot API" />
-<img src="https://img.shields.io/badge/REST%20APIs-0d1117?style=flat-square&logo=postman&logoColor=ff6c37" alt="REST APIs" />
-<img src="https://img.shields.io/badge/Crypto%20Payments-F7931A?style=flat-square&logo=bitcoin&logoColor=white" alt="Crypto payments" />
 
-</div>
 
-## 🧩 How I Work
 
-```mermaid
-flowchart LR
-    A[Understand<br/>goals and limits] --> B[Plan<br/>architecture and stack]
-    B --> C[Build<br/>clean, small pieces]
-    C --> D[Test<br/>flows, edge cases, security]
-    D --> E[Deliver<br/>setup and usage guide]
-```
-
-## 💼 Freelance Availability
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/STATUS-AVAILABLE%20FOR%20FREELANCE-2ea043?style=for-the-badge" alt="Available" />
-
-</div>
-
-I take on new projects directly. Send me what you need, your goals, and any requirements, and we will agree on scope and approach together.
-
-```python
-class FreelanceAvailability:
-    status = "OPEN_FOR_HIRE"
-    services = [
-        "Python automation and scraping",
-        "FastAPI backend and API development",
-        "Next.js full-stack applications",
-        "Telegram bots and crypto payment integrations",
-        "Security audits for AI-built web apps",
-    ]
-    contact = "https://t.me/anhafdev"
-```
-
-<div align="center">
-
-<a href="https://t.me/anhafdev"><img src="https://img.shields.io/badge/CONTACT%20ME%20ON%20TELEGRAM-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Contact on Telegram" /></a>
-<a href="https://anhaf.dev"><img src="https://img.shields.io/badge/VISIT%20MY%20PORTFOLIO-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit portfolio" /></a>
-
-<br /><br />
-
-<sub>Build with purpose. Automate the repetitive. Create software that matters.</sub>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:1f6feb,60:0b3d91,100:0d1117&section=footer" alt="" />
-
-</div>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=800&color=2F6BFF&center=true&vCenter=true&width=600&lines=Software+you+can+rely+on.;Open+for+freelance+work+%E2%80%94+let's+build." alt="Software you can rely on"/>
+</p>
